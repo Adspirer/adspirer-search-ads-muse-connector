@@ -1,6 +1,6 @@
 # Tool documentation: Adspirer Search Ads
 
-Endpoint: `https://mcp.adspirer.com/search-ads`. Tool list as served on 2026-11-02: 15 top-level tools (10 read, 2 write, 3 sensitive write). The live `tools/list` response is authoritative; re-check it before submitting and update this file if it differs.
+Endpoint: `https://mcp.adspirer.com/search-ads`. Tool list as served on 2026-12-19: 17 top-level tools (11 read, 3 write, 3 sensitive write). The live `tools/list` response is authoritative; re-check it before submitting and update this file if it differs.
 
 Classes follow the Muse connector guidelines (§3): **Read** changes nothing; **Write** creates, changes or deletes something; **Sensitive write** is consequential or irreversible, such as spending money or deleting data. A tool that can both read and write is classified as a write.
 
@@ -9,6 +9,8 @@ Classes follow the Muse connector guidelines (§3): **Read** changes nothing; **
 | `start_here` | Read | Orientation for a new or unsure user: what is connected and what to try first. |
 | `get_connections_status` | Read | Lists the user's connected ad accounts and their health. |
 | `get_usage_status` | Read | Shows the user's Adspirer plan, quota and usage this period. |
+| `report_issue_to_adspirer` | Write | Files a problem, feedback or a proposal from the user to the Adspirer team and returns a reference (`ADS-...`). Text only. It never changes anything in an ad platform; it is free, limited per day, and used only after the user agrees. |
+| `my_adspirer_issues` | Read | Lists the user's own reports to Adspirer with their status, or, given one `ADS-...` reference, that report's detail, status history and notes from the Adspirer team. |
 | `get_tool_schema` | Read | Returns the exact input schema for a tool before it is called. |
 | `get_campaign_performance` | Read | Google Ads campaign performance for a date range. |
 | `audit_conversion_tracking` | Read | Checks conversion-tracking health on the connected Google Ads account. |

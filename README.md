@@ -26,7 +26,7 @@ An Adspirer account and admin access to at least one Google Ads or Microsoft Adv
 
 ## Tools
 
-15 top-level tools, each classified Read, Write or Sensitive write in [submission/TOOLS.md](submission/TOOLS.md). Every platform has a read-only router that the server enforces, and every write router asks for confirmation on the server before it runs.
+17 top-level tools, each classified Read, Write or Sensitive write in [submission/TOOLS.md](submission/TOOLS.md). Every platform has a read-only router that the server enforces, and every write router asks for confirmation on the server before it runs.
 
 ## Submission workflow
 

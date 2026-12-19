@@ -1,6 +1,6 @@
 {
   "format": "adspirer-submission-kit-v1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Adspirer Search Ads",
   "company": "Adspirer",
   "description": "PPC and paid search agent for Google Ads and Microsoft Advertising (Bing Ads). Research keywords and competitor ads, review search performance, find wasted spend, audit conversion tracking, and plan, create and optimize search campaigns, with your approval before any change that affects spend.",
@@ -19,7 +19,7 @@
   "authentication": "OAuth with PKCE",
   "pkceMethod": "S256",
   "accessRequirements": "An Adspirer account and admin access to at least one Google Ads or Microsoft Advertising account (read-only access is enough for reporting).",
-  "toolCatalogDate": "2026-11-02",
+  "toolCatalogDate": "2026-12-19",
   "tools": [
     {
       "name": "start_here",
@@ -31,6 +31,14 @@
     },
     {
       "name": "get_usage_status",
+      "class": "Read"
+    },
+    {
+      "name": "report_issue_to_adspirer",
+      "class": "Write"
+    },
+    {
+      "name": "my_adspirer_issues",
       "class": "Read"
     },
     {

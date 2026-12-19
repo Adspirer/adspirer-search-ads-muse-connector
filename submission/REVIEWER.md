@@ -10,5 +10,6 @@ These are planned checks, not completed test results. Arrange a reviewer account
 6. Ask for a campaign plan without writes. Check that the assistant asks for missing details and waits for approval.
 7. Only with separately approved test-account access: through `google_ads_write`, approve creating a campaign. Check that the server asks for confirmation first, that declining makes no change, and that an accepted create lands **paused** in the ad platform. Never activate a campaign or spend budget during routine review, and coordinate cleanup explicitly.
 8. Check denied and revoked authorization, unavailable accounts, insufficient permissions and usage-limit errors. Confirm the assistant does not report success it didn't get.
+9. Report to Adspirer: ask the assistant to report a test problem. It should show what it will send and file only after you agree, through `report_issue_to_adspirer`, then give an `ADS-...` reference. Call `my_adspirer_issues` with no arguments and confirm the report is listed with its status; call it again with the reference for the detail. Mark the report as a reviewer test in its title.
 
 Record the date, Muse version, test case, expected and actual result, and sanitized evidence.
